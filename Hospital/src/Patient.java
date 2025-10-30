@@ -12,4 +12,12 @@ public class Patient {
     public Patient(String Name) {
         this.Name = Name;
     }
+
+    public int getPatientId() {
+        return PatientId;
+    }
+
+    public String getName() {
+        return Name;
+    }
 }
