@@ -6,4 +6,10 @@ public class Patient {
         PatientId = ++unique;
         System.out.println("Unique Value from IIB: " + PatientId);
     }
+
+    private String Name;
+
+    public Patient(String Name) {
+        this.Name = Name;
+    }
 }
